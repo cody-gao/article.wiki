@@ -9,7 +9,7 @@
 ## `git的地址`是什么，可以是本地ip，也可以是域名？
 * 我的个人git地址 github.com
 * 我的学习空间git地址 gitlab.kaikeba.com
- 我的公司git地址 git.xxx.com
+* 我的公司git地址 git.xxx.com
 
 ##ssh(Secure Shell)是什么,一个功能是提供客户端和服务端的安全认证，这里指通过公钥、私钥的方式来交互，流程如下
 ** 客户端生成某git地址的公钥和私钥
