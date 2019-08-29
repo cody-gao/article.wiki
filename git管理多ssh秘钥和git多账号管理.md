@@ -2,10 +2,12 @@
 
 # 先来了解一些基本概念
 ## git账号是什么，对应的即用户名+邮箱?
-### 我的个人账号 codygao 25013xxxx@qq.com
-### 我的学习账号 java09xxxxxx java09xxxxxx@java09xxxxxx
+我的个人账号 codygao 25013xxxx@qq.com
+我的学习账号 java09xxxxxx java09xxxxxx@java09xxxxxx
 
-## git在网络上的地址是什么，可以是本地，也可以是域名？
-### 我的个人账号地址 github.com
-### 我的学习账号地址 gitlab.kaikeba.com
+## git在网络上的地址是什么，可以是本地ip，也可以是域名？
+我的个人账号地址 github.com
+我的学习账号地址 gitlab.kaikeba.com
+
+##ssh是什么
 
