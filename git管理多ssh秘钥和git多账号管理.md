@@ -22,4 +22,8 @@
 ssh-keygen -t rsa -C "java09xxxx@java09xxxx"
 * 注意这里要起个单独的名字id_rsa_java09，否则会覆盖id_rsa之前的配置： 
 Enter file in which to save the key (/Users/didi/.ssh/id_rsa):
-* 之后一路回车就好了
+* 之后一路回车就好了 cd /Users/didi/.ssh/ && ls 进去后可以看到 id_rsa_java09的私钥和id_rsa_java09.pub的公钥
+cat id_rsa_java09.pub  ，下一步copy公钥内容并粘贴到gitlab.kaikeba.com中
+*在服务端个人中心中添加公钥
+打开gitlab.kaikeba.com，右键右上角的个人头像，进入 setting,选择页面左边SSH keys进入后，Add an SSH key中添加公钥，名字用默认的就好。
+*
