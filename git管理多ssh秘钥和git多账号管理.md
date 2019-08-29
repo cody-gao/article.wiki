@@ -4,10 +4,22 @@
 ## `git账号`是什么，对应的即用户名+邮箱?
 * 我的个人账号 codygao 25013xxxx@qq.com
 * 我的学习账号 java09xxxxxx java09xxxxxx@java09xxxxxx
+* 我的公司账号 gaoxxx gaoxxx@xxx.com
 
-## `git的网络地址`是什么，可以是本地ip，也可以是域名？
-* 我的个人账号地址 github.com
-* 我的学习账号地址 gitlab.kaikeba.com
+## `git的地址`是什么，可以是本地ip，也可以是域名？
+* 我的个人git地址 github.com
+* 我的学习空间git地址 gitlab.kaikeba.com
+ 我的公司git地址 git.xxx.com
 
-##ssh是什么
+##ssh(Secure Shell)是什么,一个功能是提供客户端和服务端的安全认证，这里指通过公钥、私钥的方式来交互，流程如下
+** 客户端生成某git地址的公钥和私钥
+** 把公钥保存到git地址上
+** 客户端通过本地私钥和服务端建立安全连接，保持通信
+** 通过git命令拉取远程服务器分支到本地
 
+#开始操作吧,这里讲如何通过我的学习账号连接学习地址，并拉取某个分支代码
+* 创建公钥和私钥：
+ssh-keygen -t rsa -C "java09xxxx@java09xxxx"
+* 注意这里要起个单独的名字id_rsa_java09，否则会覆盖id_rsa之前的配置： 
+Enter file in which to save the key (/Users/didi/.ssh/id_rsa):
+* 之后一路回车就好了
