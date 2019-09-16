@@ -28,3 +28,6 @@ Or, if you don't want/need a background service you can just run:
 
 ### 启动
 redis-server /usr/local/etc/redis.conf
+
+### 命令行
+redis-cli
