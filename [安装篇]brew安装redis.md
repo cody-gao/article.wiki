@@ -1,6 +1,8 @@
 # mac下使用包管理器brew安装redis
-* brew search redis
-* brew install redis@4.0
+```bash
+brew search redis
+brew install redis@4.0
+```
 * 安装完成，记住下面的安装路径
 
 `redis@4.0 is keg-only, which means it was not symlinked into /usr/local,
@@ -20,21 +22,29 @@ Or, if you don't want/need a background service you can just run:
 
 # 配置redis
 ### 配置环境变量
-*  echo 'export PATH="/usr/local/opt/redis@4.0/bin:$PATH"' >> ~/.bash_profile
+```bash
+echo 'export PATH="/usr/local/opt/redis@4.0/bin:$PATH"' >> ~/.bash_profile
+```
 * 在终端输入 echo $PATH|grep redis 看是否生效
 
 ### 以守护进程方式启动
 修改 redis.conf中daemonize为yes
 
 ### 启动
+* 默认运行在本机 6379端口，执行后查看启动是否成功 
+```bash
 redis-server /usr/local/etc/redis.conf
-* 默认运行在本机 6379端口，查看启动是否成功 redis-cli ping
-* 或者 ps aux|grep redis 查看
+redis-cli ping #查看是否ping通
+ps aux|grep redis #或者查看进程
+```
 
 
 ### 使用命令行测试
+```bash
 redis-cli
-
+```
 
 ### 卸载命令
+```bash
 brew uninstall redis rm ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
+```
