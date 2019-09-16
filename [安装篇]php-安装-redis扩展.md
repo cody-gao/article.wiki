@@ -12,4 +12,14 @@ git clone git@github.com:phpredis/phpredis.git
 * 通过git拉渠道phpredis二进制安装包后，下面开始安装
 ```bash
 cd phpredis
+phpize #生成configure文件
+whereis php-config #查找php-config的位置
+./configure --with-php-config=/usr/local/php/bin/php-config
 ```
+
+```bash
+make && make install
+```
+* 出现以下出错，说明版本不对，我下载的redis版本是4.0.14
+
+`./common.h:12:10: fatal error: 'zend_smart_str.h' file not found`
