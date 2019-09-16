@@ -27,4 +27,4 @@ Or, if you don't want/need a background service you can just run:
 修改 redis.conf中daemonize为yes
 
 ### 启动
-redis-cli /usr/local/etc/redis.conf
+redis-server /usr/local/etc/redis.conf
