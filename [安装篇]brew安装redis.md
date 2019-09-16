@@ -28,7 +28,15 @@ Or, if you don't want/need a background service you can just run:
 
 ### 启动
 redis-server /usr/local/etc/redis.conf
-默认运行在本机 6379端口，netstat -an|grep redis 查看是否启动成功。
+* 默认运行在本机 6379端口，查看启动是否成功 redis-cli ping
+* 或者 ps aux|grep redis 查看
+
 
 ### 使用命令行测试
 redis-cli
+
+### 查看配置信息
+
+
+### 卸载命令
+brew uninstall redis rm ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
