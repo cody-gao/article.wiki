@@ -1,7 +1,7 @@
 # mac下使用包管理器brew安装redis
 * brew search redis
 * brew install redis@4.0
-* 安装完成，记住下面的安装陌路
+* 安装完成，记住下面的安装路径
 
 `redis@4.0 is keg-only, which means it was not symlinked into /usr/local,
 because this is an alternate version of another formula.
