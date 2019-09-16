@@ -10,7 +10,7 @@ cd /usr/local/var/ && mkdir /usr/local/var/package_cody && cd /usr/local/var/pac
 git clone git@github.com:phpredis/phpredis.git
 ```
 
-* 查找phpredis 扩展版本，我们这里使用4.0.14版本 http://pecl.php.net/package-stats.php,找到redis的4.0.1版本
+* 查找phpredis 扩展版本，我们这里使用4.0.14版本 http://pecl.php.net/package-stats.php ,找到redis的4.0.1版本
 http://pecl.php.net/get/redis-4.0.1.tgz 并下载
 或者使用git仓库下载 https://github.com/phpredis/phpredis/releases
 
