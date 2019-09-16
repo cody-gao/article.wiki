@@ -35,8 +35,6 @@ redis-server /usr/local/etc/redis.conf
 ### 使用命令行测试
 redis-cli
 
-### 查看配置信息
-
 
 ### 卸载命令
 brew uninstall redis rm ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
