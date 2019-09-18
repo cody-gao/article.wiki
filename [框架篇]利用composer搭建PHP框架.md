@@ -19,7 +19,7 @@ require: {
 打开nginx配置文件，添加一个虚拟主机,端口使用8081
 ```nginx
     server {
-	    listen 8081;
+	listen 8081;
         server_name  localhost;
         location / {
             root /usr/local/var/www/hppro/myframework/public;
