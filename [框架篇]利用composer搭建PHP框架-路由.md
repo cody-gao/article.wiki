@@ -10,7 +10,7 @@ require: {
 ```
 `composer提示生成如下文件,使用过composer的应该知道：composer.json	composer.lock	vendor`
 
-## 创建入口文件
+## 框架和路由
 * 在myframework中新建入口文件 public/index.php，其中public文件夹为对外暴露的文件（在nginx上可以访问的目录），编写index.php:
 ```php
 //自动加载composer下的组件
