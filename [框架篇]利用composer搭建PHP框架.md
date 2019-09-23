@@ -18,6 +18,8 @@ require "../vendor/autoload.php";
 
 require "../config/routes.php";
 ```
+* 路由的核心功能就是请求分发，把http请求分发到对应的controller和action处理，use macaw router组件的用法，参考：https://packagist.org/packages/noahbuscher/macaw
+
 * route.php中配置路由关系
 ```php
 use \NoahBuscher\Macaw\Macaw;
@@ -42,11 +44,25 @@ class HomeController extends BaseController
     }
 }
 ```
+* 配置composer.json,使controllers文件和modle文件可以自动加载,这里使用classmap方式
 
-* 路由的核心功能就是请求分发，把http请求分发到对应的controller和action处理，use macaw router组件的用法，参考：https://packagist.org/packages/noahbuscher/macaw
-
-
-
+```json
+{
+    "require": {
+        "noahbuscher/macaw": "dev-master"
+    },
+    "autoload": {
+        "classmap": [
+            "app/controllers",
+            "app/models"
+        ]
+    }
+}
+```
+* 配置完要刷新一下才能生效(执行后会刷新vender/composer/autoload_classmap.php中的namespace映射关系)，运行 
+```bash
+composer dump-autoload
+```
 
 ## 创建nginx虚拟主机
 打开nginx配置文件，添加一个虚拟主机,端口使用8081
@@ -68,9 +84,11 @@ class HomeController extends BaseController
         }
     }
 ```
-* 重启nginx，然后查看入口文件是否可以正常访问 http://localhost:8081/
+* 重启nginx
 ```bash
 nginx -t #测试nginx是否配置正确
 nginx -s reload #重启nginx
 ```
 
+* 最后，查看入口文件是否可以正常访问 http://localhost:8081/ ，可以看到
+`home index`
