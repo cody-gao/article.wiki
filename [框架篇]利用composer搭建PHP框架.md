@@ -44,7 +44,7 @@ class HomeController extends BaseController
     }
 }
 ```
-* 配置composer.json,使controllers文件和modle文件可以自动加载,这里使用classmap方式
+* 配置composer.json,使controllers文件和models文件可以自动加载,这里使用classmap方式
 
 ```json
 {
