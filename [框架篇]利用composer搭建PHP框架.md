@@ -11,9 +11,42 @@ require: {
 `composer提示生成如下文件,使用过composer的应该知道：composer.json	composer.lock	vendor`
 
 ## 创建入口文件
-** 在myframework中新建入口文件 public/index.php，其中public文件夹为对外暴露的文件（在nginx上可以访问的目录），编写index.php:
+* 在myframework中新建入口文件 public/index.php，其中public文件夹为对外暴露的文件（在nginx上可以访问的目录），编写index.php:
+```php
+//自动加载composer下的组件
+require "../vendor/autoload.php";
+
+require "../config/routes.php";
+```
+* route.php中配置路由关系
+```php
+use \NoahBuscher\Macaw\Macaw;
+
+Macaw::get('/', 'HomeController@index'); //home控制器
+
+//路由分发
+Macaw::dispatch();
+```
+
+* 在app/controllers下新建HomeController.php控制器（同目录下可以有个base控制器，做为所有控制器的基类）
+```php
+class HomeController extends BaseController
+{
+    public function __construct()
+    {
+    }
+
+    public function index()
+    {
+        echo "home index";
+    }
+}
+```
 
 * 路由的核心功能就是请求分发，把http请求分发到对应的controller和action处理，use macaw router组件的用法，参考：https://packagist.org/packages/noahbuscher/macaw
+
+
+
 
 ## 创建nginx虚拟主机
 打开nginx配置文件，添加一个虚拟主机,端口使用8081
