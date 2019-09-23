@@ -91,4 +91,4 @@ nginx -s reload #重启nginx
 ```
 
 * 最后，查看入口文件是否可以正常访问 http://localhost:8081/ ，可以看到
-`home index`
+`home index`。
