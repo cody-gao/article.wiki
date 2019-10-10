@@ -69,7 +69,7 @@ get /my_test
 
 * 停止服务
 ```bash
-sudo ./zkServer.sh status
+sudo ./zkServer.sh stop
 ```
 
 # 安装-集群部署
@@ -100,7 +100,7 @@ cd /usr/local/zookeeper/bin
 sudo ./zkServer.sh start /usr/local/zookeeper/conf/zk01.cfg
 sudo ./zkServer.sh start /usr/local/zookeeper/conf/zk02.cfg
 sudo ./zkServer.sh start /usr/local/zookeeper/conf/zk03.cfg
-netstat -an|grep 2181 
+./zkServer.sh status /usr/local/zookeeper/conf/zoo3.cfg #查看集群状态
 ```
 
 ## 测试一下
