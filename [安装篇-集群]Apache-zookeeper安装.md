@@ -8,7 +8,8 @@ sudo mv apache-zookeeper-3.5.5-bin /usr/local
 ln -s apache-zookeeper-3.5.5-bin zookeeper
 ```
 
-## 安装-单机
+# 安装-单机部署
+## 单机配置
 * 依赖：zookeeper是java开发的，所以首先要有java环境，配置JAVA_HOME，这里不展开了，我的java版本是jdk-1.8
 * 开始安装，非常简单
 ```bash
@@ -71,4 +72,47 @@ get /my_test
 sudo ./zkServer.sh status
 ```
 
-## 安装-集群
+# 安装-集群部署
+## 集群配置
+* 起三个服务组成zk集群，需准备各自的数据目录和配置文件
+```bash
+sudo mkdir /data/zk01 && echo "1" > /data/zk01/myid
+sudo mkdir /data/zk02 && echo "2" > /data/zk01/myid
+sudo mkdir /data/zk03 && echo "3" > /data/zk01/myid
+cd /usr/local/zookeeper/conf && sudo cp zoo_sample.cfg zk01.cfg
+vi zk01.cfg
+```
+```bash
+tickTime=2000
+initLimit=10
+syncLimit=5
+dataDir=/data/zk01
+clientPort=2181
+server.1=127.0.0.1:6001:6101
+server.2=127.0.0.1:6002:6102
+server.3=127.0.0.1:6003:6103
+```
+* 按上面的格式创建zk02（端口2182）、zk03（端口2183）的配置。
+
+## 启动
+```c
+cd /usr/local/zookeeper/bin
+sudo ./zkServer.sh start /usr/local/zookeeper/conf/zk01.cfg
+sudo ./zkServer.sh start /usr/local/zookeeper/conf/zk02.cfg
+sudo ./zkServer.sh start /usr/local/zookeeper/conf/zk03.cfg
+netstat -an|grep 2181 
+```
+
+## 测试一下
+```bash
+sudo zkCli.sh -server 127.0.0.1:2181 #进入zk01
+create /my_test_2181 2181 #创建一个结点
+sudo zkCli.sh -server 127.0.0.1:2183 #再起一个命令行，进入zk03
+get /my_test_2181
+```
+* 在终端可以看到在zk03上可以看到zk01创建的节点数据，说明集群数据保持同步。
+
+`
+[zk: 127.0.0.1:2183(CONNECTED) 0] get /my_test_2181
+2181
+`
