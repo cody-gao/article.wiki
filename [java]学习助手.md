@@ -9,3 +9,5 @@
 * 快捷方式把代码 抽取为方法extract Method...  mac快捷键 `option+command+m`
 * 快速添加类方法 getter/setter/constructor mac快捷键 `command+n`
 * 快速添加代码块 try-catch mac快捷键 `option+command+t`
+* 格式化  mac快捷键 `option+command+l`
+* [https://wiki.jikexueyuan.com/project/intellij-idea-tutorial/keymap-mac-introduce.html](参考)
