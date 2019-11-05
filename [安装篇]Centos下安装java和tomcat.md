@@ -33,8 +33,17 @@ tar zxvf apache-tomcat-9.0.27.tar.gz -C /usr/local/java/
 cd /usr/local/java
 ln -s apache-tomcat-9.0.27 tomcat
 ```
+## 配置tomcat
+```bash
+cd /etc/profile.d/ && vim tomcat.sh
 
-## 配置&启动tomcat
+CATALINA_BASE=/usr/local/tomcat
+PATH=$CATALINA_BASE/bin:$PATH
+export PATH CATALINA_BASE
+
+source tomcat.sh
+```
+## 启动tomcat
 ```bash
 mkdir -p /usr/local/tomcat/logs
 /usr/local/tomcat/bin/startup.sh #保证脚本有权限，若关闭使用shutdown.sh
