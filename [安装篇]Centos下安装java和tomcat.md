@@ -49,5 +49,5 @@ mkdir -p /usr/local/tomcat/logs
 /usr/local/tomcat/bin/startup.sh #保证脚本有权限，若关闭使用shutdown.sh
 ps -ef|grep tomcat #查看tomcat是否启动,若不启动查看logs下的日志文件哪里有错误
 netstat -anp|grep 8080 #查看tomcat默认8080端口是否存在
-http://49.232.166.236:8080/ #打开浏览器查看首页index.jsp
+http://49.232.166.236:8080/ # 默认目录：/usr/local/tomcat/webapps/ROOT/，打开浏览器查看首页index.jsp
 ```
