@@ -40,10 +40,11 @@
 ```bash
 mvn compile #执行（第一次执行会下载各种插件、依赖包慢点）生成的target文件
 mvn test
-mvn clean #可将根目录下生成的target文件移除 
-mvn install
-```
 
+mvn clean #可将根目录下生成的target文件移除 
+mvn install # 生成target文件
+```
+## 
 
 ## 对tomcat相关定义
 
