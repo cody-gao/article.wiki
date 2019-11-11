@@ -36,7 +36,7 @@
 ```
 ### 到此为止，一个web项目的启动配置就创建好了。
 
-## 启动
+## maven下载依赖
 ```bash
 mvn compile #执行（第一次执行会下载各种插件、依赖包慢点）生成的target文件
 mvn test
@@ -44,7 +44,22 @@ mvn test
 mvn clean #可将根目录下生成的target文件移除 
 mvn install # 生成target文件
 ```
-## 
+
+## 启动
+### 方式一 编辑器启动
+* 在编辑器中，右键启动文件，比如我的启动文件是 SpringBootApplicationMain，点击`Run`
+
+### 方式二 命令启动
+```bash
+mvn spring-boot:run
+```
+
+### 方式三 java命令jar文件启动
+```bash
+mvn install #首先回到项目文件夹中把这个项目编译一下
+cd target #编译完成后切换到target目录，发现多了一个jar后缀的文件
+java -jar girl-0.0.1-SNAPSHOT.jar #启动jar包
+```
 
 ## 对tomcat相关定义
 
