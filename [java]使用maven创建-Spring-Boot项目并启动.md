@@ -36,6 +36,15 @@
 ```
 ### 到此为止，一个web项目的启动配置就创建好了。
 
+## 启动
+```bash
+mvn compile #执行（第一次执行会下载各种插件、依赖包慢点）生成的target文件
+mvn test
+mvn clean #可将根目录下生成的target文件移除 
+mvn install
+```
+
+
 ## 对tomcat相关定义
 
 ### 打包
