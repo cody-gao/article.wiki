@@ -129,5 +129,5 @@ mvn spring-boot:run
 ```bash
 mvn install #首先回到项目文件夹中把这个项目编译一下
 cd target #编译完成后切换到target目录，发现多了一个jar后缀的文件
-java -jar girl-0.0.1-SNAPSHOT.jar #启动jar包
+java -jar xxx-SNAPSHOT.jar #启动jar包
 ```
