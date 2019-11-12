@@ -60,3 +60,35 @@ mvn install #首先回到项目文件夹中把这个项目编译一下
 cd target #编译完成后切换到target目录，发现多了一个jar后缀的文件
 java -jar girl-0.0.1-SNAPSHOT.jar #启动jar包
 ```
+
+## 创建项目
+### 创建启动入口容器
+```java
+package com.codygao;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SpringBootApplicationMain {
+    public static void main(String[] args) {
+        SpringApplication.run(SpringBootApplicationMain.class,args);
+    }
+}
+```
+
+### 创建demo控制器
+```java
+package com.codygao.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+@Controller
+@ResponseBody
+public class HelloController {
+    public String hello(){
+        return "helloController hello method";
+    }
+}
+```
