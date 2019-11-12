@@ -96,3 +96,33 @@ public class HelloController {
 ## 方式二：IDEA中使用Spring Initializr自动创建项目
 * 打开IDEA，选择New Project,选择 `Spring Initializr`,下一步填入基本配置信息
 * 选择 Web，Spring Web, 完成创建（注：这里可以通过界面选择各种组件库，真是太方便了）。
+* 查看bom.xml会自动生成web、test和build信息。
+```xml
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.junit.vintage</groupId>
+                    <artifactId>junit-vintage-engine</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+```
