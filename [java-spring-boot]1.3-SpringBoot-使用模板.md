@@ -1,6 +1,6 @@
 ## 使用thymeleaf模板
 ### 依赖配置
-* 1. bom.xml载入模板依赖
+1. bom.xml载入模板依赖
 ```xml
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -8,7 +8,7 @@
         </dependency>
 ```
 
-* 2. 配置文件配置 application.properties
+2. 配置文件配置 application.properties
 ```yml
 spring.thymeleaf.cache=false
 spring.thymeleaf.prefix=classpath:/templates/
@@ -18,7 +18,7 @@ spring.thymeleaf.encoding=UTF-8
 
 ```
 
-* 3. 控制器载入Model
+3. 控制器载入Model
 ```java
 @Controller
 public class HelloController {
@@ -31,7 +31,7 @@ public class HelloController {
 }
 ```
 
-* 4. resources目录创建`templates`文件夹，并创建对应的user.html
+4. resources目录创建`templates`文件夹，并创建对应的user.html
 ```html
 <!DOCTYPE HTML>
 <html xmlns:th="http://www.thymeleaf.org">
@@ -46,5 +46,5 @@ public class HelloController {
 </html>
 ```
 
-* 5. 访问
+5. 访问
 http://localhost:8088/hello
