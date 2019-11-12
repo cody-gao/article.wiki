@@ -1,4 +1,4 @@
-## maven创建Spring Boot项目
+## 方式一：maven创建Spring Boot项目
 * 使用IDEA编辑器，选择New/Project,选择Maven方式创建，jdk版本选择安装的1.8.
 ### 项目版本定义
 填入GroupId、ArtifactId、Version
@@ -92,3 +92,7 @@ public class HelloController {
     }
 }
 ```
+
+## 方式二：IDEA中使用Spring Initializr自动创建项目
+* 打开IDEA，选择New Project,选择 `Spring Initializr`,下一步填入基本配置信息
+* 选择 Web，Spring Web, 完成创建（注：这里可以通过界面选择各种组件库，真是太方便了）。
