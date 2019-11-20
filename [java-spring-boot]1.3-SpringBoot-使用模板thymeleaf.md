@@ -48,3 +48,6 @@ public class HelloController {
 
 5. 访问
 http://localhost:8088/hello
+
+## 完整代码
+* https://github.com/cody-gao/SpringBootStudy
