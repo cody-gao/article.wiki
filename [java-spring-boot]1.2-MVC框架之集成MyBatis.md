@@ -68,7 +68,7 @@ public class User {
 ```java
 @Service #服务层注解
 public class UserService {
-    @Autowired
+    @Autowired #自动装配，注入Dao层
     private UserDao userDao;
 
     public void insertUser(String name, Integer age, double money) {
@@ -79,7 +79,7 @@ public class UserService {
 
 * User Dao
 ```java
-@Mapper #dao层和bean层的映射
+@Mapper #dao层注解：配置和bean层的映射
 public interface UserDao {
     /**
      * 查询所有用户信息
@@ -99,7 +99,7 @@ public interface UserDao {
 @RequestMapping("/user")
 public class UserController {
 
-    @Autowired
+    @Autowired #自动注入业务层service
     private UserService userService;
 
     @RequestMapping(value = "/selectAllUser")
@@ -111,3 +111,6 @@ public class UserController {
     }
 }
 ```
+
+### 测试
+* http://localhost:8088/user/selectAllUser?name=cody&age=100&money=99.0
