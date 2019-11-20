@@ -62,7 +62,7 @@ public class User {
 }
 ```
 
-### 注解方式
+## 注解方式
 
 * User Service
 ```java
@@ -114,6 +114,36 @@ public class UserController {
 
 ### 测试
 * http://localhost:8088/user/selectAllUser?name=cody&age=100&money=99.0
+
+## xml配置方式
+* 注解方式适合简单sql，xml方式适合连表查询等复杂方式
+* 创建mapper的xml配置
+* 在resources资源文件夹下创建`mapper`文件夹，然后创建UserMapper.xml
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.codygao.dao.UserDao">
+    <select id="findUserByName" parameterType="String" resultType="com.codygao.bean.User">
+        SELECT * FROM user WHERE name = #{name} LIMIT 1
+    </select>
+</mapper>
+```
+
+* UserDao中添加接口
+```
+    /**
+     * 通过名字查询用户信息
+     */
+    User findUserByName(String name);
+```
+
+* 配置文件application.properties添加mapper文件的位置
+```yaml
+#mybatis配置
+mybatis.mapper-locations=classpath:mapper/*.xml
+```
 
 ## 完整代码
 * https://github.com/cody-gao/SpringBootStudy
