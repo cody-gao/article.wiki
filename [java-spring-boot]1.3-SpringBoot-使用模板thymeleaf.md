@@ -1,4 +1,4 @@
-## 使用thymeleaf模板
+## 使用模板thymeleaf
 ### 依赖配置
 1. bom.xml载入模板依赖
 ```xml
