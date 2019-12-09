@@ -1,0 +1,1 @@
+[1.0 安装篇](https://github.com/cody-gao/article/wiki/%5B%E5%AE%89%E8%A3%85%E7%AF%87%5D1.0-mac-brew-%E5%AE%89%E8%A3%85Lnmp)
