@@ -1,7 +1,9 @@
 * 1. 安装篇
 * * 1.0 [安装篇]mac brew 安装Lnmp
 * * 1.1 [安装篇]brew安装启动redis
-* * 1.2 [安装篇]php扩展安装 之redis扩展
+* * 1.2 [安装篇
+***
+]php扩展安装 之redis扩展
 * * 1.3 [安装篇 集群]Apache zookeeper安装
 * * 1.4 [安装篇 集群]codis实现redis集群
 * * 1.5 [安装篇]Centos下安装java和tomcat
