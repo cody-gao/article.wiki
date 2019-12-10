@@ -31,6 +31,9 @@ Study Now!
 ### 5. 分布式
 * * [5.0 [分布式]专业名词解释](https://github.com/cody-gao/article/wiki/5.0-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D%E4%B8%93%E4%B8%9A%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
 
+### 8. 安全
+* * [8.0 [安全篇] 腾讯云服务器被植入木马 挖矿病毒](https://github.com/cody-gao/article/wiki/8.0-%5B%E5%AE%89%E5%85%A8%E7%AF%87%5D-%E8%85%BE%E8%AE%AF%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%A2%AB%E6%A4%8D%E5%85%A5%E6%9C%A8%E9%A9%AC-%E6%8C%96%E7%9F%BF%E7%97%85%E6%AF%92)
+
 ### 9. 工具
 * * [9.1 git管理多ssh秘钥和git多账号管理](https://github.com/cody-gao/article/wiki/9.1-%5B%E5%B7%A5%E5%85%B7%E7%AF%87%5D-git%E7%AE%A1%E7%90%86%E5%A4%9Assh%E7%A7%98%E9%92%A5%E5%92%8Cgit%E5%A4%9A%E8%B4%A6%E5%8F%B7%E7%AE%A1%E7%90%86)
 * * [9.2 linux navi 实用的交互式命令行速查工具](https://github.com/cody-gao/article/wiki/9.2-%5B%E5%B7%A5%E5%85%B7%E7%AF%87%5D-linux-navi-%E5%AE%9E%E7%94%A8%E7%9A%84%E4%BA%A4%E4%BA%92%E5%BC%8F%E5%91%BD%E4%BB%A4%E8%A1%8C%E9%80%9F%E6%9F%A5%E5%B7%A5%E5%85%B7)
