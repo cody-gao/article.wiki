@@ -30,6 +30,7 @@ Study Now!
 
 ### 5. 分布式
 * * [5.0 [分布式]专业名词解释](https://github.com/cody-gao/article/wiki/5.0-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D%E4%B8%93%E4%B8%9A%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
+* * [5.1 [分布式]技术图谱](https://github.com/cody-gao/article/wiki/5.1-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D%E6%8A%80%E6%9C%AF%E5%9B%BE%E8%B0%B1)
 
 ### 6. 数据结构和算法
 * * [6.0 [数据结构和算法]java里的hashmap实现](https://github.com/cody-gao/article/wiki/)
