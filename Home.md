@@ -34,7 +34,7 @@ Study Now!
 * * [5.2 [分布式]zookeeper](https://github.com/cody-gao/article/wiki/5.2-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D-zookeeper)
 
 
-### 6. 数据结构和算法
+### 6. 编程技术
 * * [6.0 [数据结构和算法]java里的hashmap实现](https://github.com/cody-gao/article/wiki/)
 
 ### 8. 安全
