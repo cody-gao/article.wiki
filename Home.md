@@ -32,10 +32,12 @@ Study Now!
 * * [5.0 [分布式]专业名词解释](https://github.com/cody-gao/article/wiki/5.0-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D%E4%B8%93%E4%B8%9A%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
 * * [5.1 [分布式]技术图谱](https://github.com/cody-gao/article/wiki/5.1-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D%E6%8A%80%E6%9C%AF%E5%9B%BE%E8%B0%B1)
 * * [5.2 [分布式]zookeeper](https://github.com/cody-gao/article/wiki/5.2-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D-zookeeper)
+* * [5.3 [分布式]一致性](https://github.com/cody-gao/article/wiki/5.3-%5B%E5%88%86%E5%B8%83%E5%BC%8F%5D-%E4%B8%80%E8%87%B4%E6%80%A7)
 
 
 ### 6. 编程技术
-* * [6.0 [数据结构和算法]java里的hashmap实现](https://github.com/cody-gao/article/wiki/)
+* * [6.0 [编程技术]java里的hashmap实现](https://github.com/cody-gao/article/wiki/6.0-%5B%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95%5Djava%E9%87%8C%E7%9A%84hashmap%E5%AE%9E%E7%8E%B0)
+* * [6.0 [编程技术]代码重构](https://github.com/cody-gao/article/wiki/6.2-%5B%E7%BC%96%E7%A8%8B%5D-%E9%87%8D%E6%9E%84)
 
 ### 8. 安全
 * * [8.0 [安全篇] 腾讯云服务器被植入木马 挖矿病毒](https://github.com/cody-gao/article/wiki/8.0-%5B%E5%AE%89%E5%85%A8%E7%AF%87%5D-%E8%85%BE%E8%AE%AF%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%A2%AB%E6%A4%8D%E5%85%A5%E6%9C%A8%E9%A9%AC-%E6%8C%96%E7%9F%BF%E7%97%85%E6%AF%92)
