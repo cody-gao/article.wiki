@@ -9,6 +9,8 @@ Study Now!
 * * [1.5 [安装篇]Centos下安装java和tomcat](https://github.com/cody-gao/article/wiki/1.5-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5DCentos%E4%B8%8B%E5%AE%89%E8%A3%85java%E5%92%8Ctomcat)
 * * [1.6 [安装篇]centos7下安装redis5并配置自启动](https://github.com/cody-gao/article/wiki/1.6-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5Dcentos7%E4%B8%8B%E5%AE%89%E8%A3%85redis5%E5%B9%B6%E9%85%8D%E7%BD%AE%E8%87%AA%E5%90%AF%E5%8A%A8)
 * * [1.7 [安装篇]centos下安装git](https://github.com/cody-gao/article/wiki/1.7-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5Dcentos%E4%B8%8B%E5%AE%89%E8%A3%85git)
+* * [1.8 [安装篇]brew安装openresty](https://github.com/cody-gao/article/wiki/1.8-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5Dbrew%E5%AE%89%E8%A3%85openresty)
+
 
 ### 2. 框架篇
 * * [2.0 [框架篇]PHP 服务容器介绍](https://github.com/cody-gao/article/wiki/2.0-%5B%E6%A1%86%E6%9E%B6%E7%AF%87%5DPHP-%E6%9C%8D%E5%8A%A1%E5%AE%B9%E5%99%A8%E4%BB%8B%E7%BB%8D)
