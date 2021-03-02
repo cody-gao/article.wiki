@@ -22,6 +22,7 @@ Study Now!
 * * [3.00 [java]配置 Mac IntelliJ idea编辑器安装和注册](https://github.com/cody-gao/article/wiki/3.00-%5Bjava%5D%E9%85%8D%E7%BD%AE-Mac-IntelliJ-idea%E7%BC%96%E8%BE%91%E5%99%A8%E5%AE%89%E8%A3%85%E5%92%8C%E6%B3%A8%E5%86%8C)
 * * [3.01 [java spring boot]使用maven创建 Spring Boot项目并启动](https://github.com/cody-gao/article/wiki/3.01-%5Bjava-spring-boot%5D%E4%BD%BF%E7%94%A8maven%E5%88%9B%E5%BB%BA-Spring-Boot%E9%A1%B9%E7%9B%AE%E5%B9%B6%E5%90%AF%E5%8A%A8)
 * * [3.02 [java]学习助手](https://github.com/cody-gao/article/wiki/3.02-%5Bjava%5D%E5%AD%A6%E4%B9%A0%E5%8A%A9%E6%89%8B)
+* * [3.03 [java]mac下java安装和环境部署](https://github.com/cody-gao/article/wiki/3.03-mac%E4%B8%8Bjava%E5%AE%89%E8%A3%85%E5%92%8C%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 * * [3.1 [java spring boot]spring boot中的bom.xml的tomcat相关配置](https://github.com/cody-gao/article/wiki/3.1-%5Bjava-spring-boot%5Dspring-boot%E4%B8%AD%E7%9A%84bom.xml%E7%9A%84tomcat%E7%9B%B8%E5%85%B3%E9%85%8D%E7%BD%AE)
 * * [3.2 [java spring boot]MVC框架之集成MyBatis](https://github.com/cody-gao/article/wiki/3.2-%5Bjava-spring-boot%5DMVC%E6%A1%86%E6%9E%B6%E4%B9%8B%E9%9B%86%E6%88%90MyBatis)
 * * [3.3[java spring boot] SpringBoot 使用模板thymeleaf](https://github.com/cody-gao/article/wiki/3.3%5Bjava-spring-boot%5D-SpringBoot-%E4%BD%BF%E7%94%A8%E6%A8%A1%E6%9D%BFthymeleaf)
