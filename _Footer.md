@@ -1,1 +1,1 @@
-## 作者：cody-gao，编程汪与程序怨原创，转载请注明出处，谢谢！
+## 作者：cody-gao，[编程汪与程序媛](https://github.com/cody-gao/article/wiki)，转载请注明[链接](https://github.com/cody-gao/article/wiki)及出处，谢谢！
