@@ -1,5 +1,8 @@
 Study Now!
 
+### 0. 架构篇
+* * [0.1 [架构篇]辩题](https://github.com/cody-gao/article/wiki/链接)
+
 ### 1. 安装篇
 * * [1.0 [安装篇]mac brew 安装Lnmp](https://github.com/cody-gao/article/wiki/1.0-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5Dmac-brew-%E5%AE%89%E8%A3%85Lnmp)
 * * [1.1 [安装篇]brew安装启动redis](https://github.com/cody-gao/article/wiki/1.1-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5Dbrew%E5%AE%89%E8%A3%85%E5%90%AF%E5%8A%A8redis)
