@@ -2,6 +2,8 @@ Study Now!
 
 ### 0. 架构篇
 * * [0.1 [架构篇-中间件技术]异构系统融合通用方案 基于mysql canal 消息中间件实现](https://github.com/cody-gao/article/wiki/%E5%BC%82%E6%9E%84%E7%B3%BB%E7%BB%9F%E8%9E%8D%E5%90%88%E9%80%9A%E7%94%A8%E6%96%B9%E6%A1%88-%E5%9F%BA%E4%BA%8Emysql-canal-%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%AE%9E%E7%8E%B0)
+* * [0.2 [架构篇-业务架构]多租户系统设计](https://github.com/cody-gao/article/wiki/%E5%BC%82%E6%9E%84%E7%B3%BB%E7%BB%9F%E8%9E%8D%E5%90%88%E9%80%9A%E7%94%A8%E6%96%B9%E6%A1%88-%E5%9F%BA%E4%BA%8Emysql-canal-%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%AE%9E%E7%8E%B0)
+
 
 ### 1. 安装篇
 * * [1.0 [安装篇]mac brew 安装Lnmp](https://github.com/cody-gao/article/wiki/1.0-%5B%E5%AE%89%E8%A3%85%E7%AF%87%5Dmac-brew-%E5%AE%89%E8%A3%85Lnmp)
